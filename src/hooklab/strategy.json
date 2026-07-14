@@ -1,0 +1,103 @@
+{
+  "version": "Northstar Social Media Strategy 2026 — LinkedIn-First, Q2 2026 (DEMO DATA)",
+  "core_principle": "On socials, buyers aren't just passively consuming — they're looking for human validation, peer credibility, expert perspective, thought-provoking ideas, and edutainment.",
+  "aspirational_brand_references": ["Linear", "Notion", "Vanta"],
+  "anti_references": ["Legacy enterprise suites", "Category-incumbent CRMs", "Feature-list-first vendors"],
+  "voice_principles": [
+    "Specific over generic",
+    "Confident, not arrogant",
+    "Practitioner-to-practitioner",
+    "Challenger energy",
+    "Human, not corporate"
+  ],
+  "topic_clusters": [
+    {
+      "name": "Meeting Intelligence & RevOps",
+      "content_share": "50%",
+      "covers": "Call and meeting intelligence, forecast accuracy, deal-risk signals, CRM hygiene, go-to-market operating models, customer stories, frameworks & templates"
+    },
+    {
+      "name": "AI at Work",
+      "content_share": "30%",
+      "covers": "Enterprise AI adoption, AI-powered productivity, the future of work, reducing meeting and busywork overhead"
+    },
+    {
+      "name": "Northstar Brand & Culture",
+      "content_share": "20%",
+      "covers": "Company milestones, leadership credibility, team stories, awards and recognition"
+    }
+  ],
+  "hook_formula": {
+    "why_hooks_matter": "Under LinkedIn's 360 Brew algorithm, the first 2 sentences are algorithmically worth 3-5x the rest of the post. Every hook must do two things: signal the topic cluster AND create a reason to read on.",
+    "patterns": [
+      {
+        "id": "claim",
+        "name": "The provocative claim",
+        "example": "Most sales forecasts are fiction dressed up as a spreadsheet.",
+        "use_when": "Challenging conventional wisdom in RevOps, GTM, or AI adoption"
+      },
+      {
+        "id": "stat",
+        "name": "The stat",
+        "example": "The average AE spends 5.5 hours a week updating the CRM. That number shouldn't exist.",
+        "use_when": "Strong proprietary number or benchmark grounding a problem"
+      },
+      {
+        "id": "scenario",
+        "name": "The concrete scenario",
+        "example": "Your top rep just left. Every deal in their pipeline is now a black box. Here's what happens next.",
+        "use_when": "Specific use case the reader can picture themselves in"
+      },
+      {
+        "id": "challenge",
+        "name": "The direct challenge",
+        "example": "If your forecast is still built from rep gut-feel, your board deck is guesswork.",
+        "use_when": "Time-sensitive positioning, competitive differentiation"
+      }
+    ]
+  },
+  "format_playbook": [
+    { "name": "Ownable Framework",        "cadence": "1x / month",  "primary_metric": "Saves + dwell",     "why": "Named frameworks Northstar coins, designed to be saved and referenced. E.g. 'The 4 Signals of a Deal About to Slip.'" },
+    { "name": "Industry Benchmark / Data","cadence": "1x / week",   "primary_metric": "Reposts + new reach","why": "Proprietary stat or benchmark, designed to be shared by practitioners. Cite source." },
+    { "name": "Point of View / Editorial","cadence": "1x / week",   "primary_metric": "Comments + saves",  "why": "Strong editorial PoV. Can be reshared from exec social advocacy." },
+    { "name": "How-To Guide / Carousel",  "cadence": "Bi-weekly",   "primary_metric": "Saves + follows",   "why": "Step-by-step for a specific practitioner task. E.g. 'How to run a deal review in 15 minutes.'" },
+    { "name": "Customer Proof",           "cadence": "1x / 2 weeks","primary_metric": "Clicks + ICP reach","why": "Won't go viral; designed for warm audiences." },
+    { "name": "Behind-the-Build",         "cadence": "Bi-weekly",   "primary_metric": "Views + shares",    "why": "How Northstar builds something. Authentic, not polished. Creator-native." },
+    { "name": "Culture / Milestone",      "cadence": "As relevant", "primary_metric": "Impressions + reposts","why": "Company moments with genuine narrative. Offsites, awards, leadership appointments. Human, specific." }
+  ],
+  "rules": {
+    "do": [
+      "Hook signals topic AND creates reason to read on (first 2 sentences)",
+      "Stick to the 3 topic clusters — profile-content match is mandatory under 360 Brew",
+      "Design for saves over likes — would someone come back to this?",
+      "Ask questions that generate substantive replies (>10 words)",
+      "Be specific. Concrete numbers, names, scenarios — not vague platitudes"
+    ],
+    "dont": [
+      "Don't post the same content across all channels — LinkedIn has its own algorithm",
+      "Don't post outside the 3 topic clusters",
+      "Don't ghost after posting — comments are part of distribution",
+      "Don't write link-only posts with no hook (algorithm penalises low dwell-time content)",
+      "Avoid corporate jargon: leverage, seamless, unlock potential, best-in-class, end-to-end, empower",
+      "Avoid emojis as a substitute for substance"
+    ]
+  },
+  "algorithm_360brew_signals": {
+    "saves":    "PRIMARY quality signal — design for 'would someone come back to this?'",
+    "reposts":  "Clearest signal of content that travels beyond existing audience — virality marker",
+    "comments_over_10_words": "Algorithm boost when threads form; ghosting after posting kills distribution",
+    "first_2_sentences": "Worth 3-5x the rest of the post in algorithmic attention"
+  },
+  "linkedin_constraints": {
+    "max_chars_body": 3000,
+    "engagement_cliff": "Most readers don't expand past ~210 characters ('see more' link) — front-load the hook",
+    "ideal_length": "1200-2200 characters for editorial posts; 600-1000 for milestone/PoV"
+  },
+  "patterns_observed_in_top_performers": [
+    "External validation (awards, analyst mentions, third-party reports) drives the highest impressions when paired with a credible human at the centre",
+    "Reposts cluster around: major product launches, scale milestones (e.g. 10,000 teams), technical credibility, third-party validation, use-case demonstrations with strong video",
+    "Hiring posts spike engagement rate (50-65%) but the strategy explicitly flags them as low strategic value — do NOT mirror them",
+    "Partnership posts co-marketed with a regionally strong partner brand outperform in that partner's home market",
+    "Culture posts (offsites, team milestones) reliably hit 15-20K impressions when emotionally specific"
+  ]
+}
